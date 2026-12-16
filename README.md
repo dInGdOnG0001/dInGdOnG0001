@@ -5,6 +5,7 @@ Building machine learning pipelines, cybersecurity browser extensions, and offli
 ---
 
 #### Featured Work
+- **[Chroma Analyst](https://github.com/dInGdOnG0001/chroma-analyst)** — Client-side color science & perceptual palette studio chatbot with CIELAB K-Means++ image extraction, OKLCH harmonies, and WCAG contrast checks.
 - **[Largest Companies Analysis & Visualization](https://github.com/dInGdOnG0001/Largest-Companies-Analysis)** — End-to-end DSLC & regression modeling (`R² = 0.78`) across 2,001 global enterprises.
 - **[LifeVault PWA](https://dingdong0001.github.io/lifevault/)** — Single-file, offline-first Progressive Web App for personal journaling, habit tracking, and expense logs.
 - **[MealMate](https://github.com/dInGdOnG0001/MealMate1)** — Full-stack meal planning web application built with Java Servlets, JSP, and MySQL.
